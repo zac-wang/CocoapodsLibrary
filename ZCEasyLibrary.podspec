@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name         = "ZCEasyLibrary"
-  spec.version      = "2.1.4"
+  spec.version      = "2.1.5"
   spec.summary      = "ZCEasyLibrary Kit"
   spec.description  = "ZCEasyLibrary 拓展库+UI库, 包含 iOS and OS X. ZCMacEasyLibrary停止更新"
   spec.homepage     = 'https://github.com/zac-wang/CocoapodsLibrary'
@@ -116,12 +116,14 @@ Pod::Spec.new do |spec|
     sp.platform     = :osx
     sp.source_files = 'Library/ZCEasyLibraryMac_sub/ZCQRCode/**/*.{h,m,c,mm}'
     sp.public_header_files = 'Library/ZCEasyLibraryMac_sub/ZCQRCode/**/*.{h}'
+    sp.frameworks   = 'ScreenCaptureKit'
   end
 
   spec.subspec 'ZCScreenCapture' do |sp|
     sp.platform     = :osx
     sp.source_files = 'Library/ZCEasyLibraryMac_sub/ZCScreenCapture/**/*.{h,m,c,mm}'
     sp.public_header_files = 'Library/ZCEasyLibraryMac_sub/ZCScreenCapture/**/*.{h}'
+    sp.frameworks   = 'ScreenCaptureKit'
   end
 
   spec.subspec 'ZCScrollTextView' do |sp|
